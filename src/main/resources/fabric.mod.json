@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "celeron_power",
+  "version": "${version}",
+  "name": "Celeron Power",
+  "description": "Low-end PC optimizer: entity/block-entity/particle culling, adaptive render distance, frame-time profiler, FPS limiter and an in-game control panel. Designed to sit alongside Sodium and FerriteCore.",
+  "authors": ["Celeron Power contributors"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.celeronpower.CeleronPowerClient"]
+  },
+  "mixins": ["celeron_power.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "sodium": "*",
+    "ferritecore": "*"
+  }
+}
